@@ -1,6 +1,6 @@
 """pyrtma.constants module
 
-This module is deprecated and included for backwards compatilibity with pyrtma 1.2.3
+This module is deprecated and included for backwards compatibility with pyrtma 1.2.3
 Constants have been moved to pyrtma.core_defs
 """
 
@@ -37,7 +37,6 @@ from .core_defs import (
     MT_MESSAGE_LOG_SAVED,
     MT_FORCE_DISCONNECT,
     MT_MODULE_READY,
-    MT_TIMING_MESSAGE,
 )
 
 from warnings import warn
